@@ -1,0 +1,10 @@
+{
+  "Version": "1.0",
+  "IncludeWorkflows": [
+    "Bai5_Main.xaml",
+    "CalculateAge.xaml"
+  ],
+  "EntryWorkflows": [
+    "Bai5_Main.xaml"
+  ]
+}

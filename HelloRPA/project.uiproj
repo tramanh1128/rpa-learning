@@ -1,0 +1,6 @@
+{
+  "Name": "HelloRPA",
+  "ProjectType": "Process",
+  "Description": "No.1 process",
+  "MainFile": "Main.xaml"
+}
